@@ -1,0 +1,14 @@
+# Build output
+bin/
+obj/
+publish/
+
+# VS Code
+.vscode/
+
+# Local screensaver artifact (too large for GitHub)
+TytScreensaver.scr
+
+# Local runtime artifacts
+*.deps.json
+*.runtimeconfig.json
